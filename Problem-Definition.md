@@ -19,4 +19,4 @@ SLN NO | Questions | Answers | objective/constraints/functions
 
 **Problem defintion..**
 
-Design a user-friendly document slasher that meets specific requirements. It is a semi-automatic slasher capable of strip cut,The slasher has a configuration suitable for office use and fits within a 2ft * 2ft * 2ft dimension. The budget for development is limited to Rs. 5000. a bin capacity of at least 0.5kgs,The development timeline is set at 4 months. The document collecting bin has an cabinet locker system. The designated bin needs emptying for continued slashing.
+Design a user-friendly document slasher that meets specific requirements. It is a semi-automatic slasher capable of strip cut,The slasher has a configuration suitable for office use and fits within a 2ft * 2ft * 2ft dimension. The budget for development is limited to Rs. 4000. a bin capacity of at least 0.5kgs. The designated bin needs emptying for continued slashing.
