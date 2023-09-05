@@ -6,10 +6,8 @@ Sl.No. | Functions
 3 | Commencing the blade's rotation
 4 | Check if the paper is undetected
 5 | Turn off the blade rotation
-6 | check for pin input
-7 | open the drawer based on input
-8 | close the drawer
-9 | switch to standby when idle
+6 | open the box after rotation stops
 
 2) **FUNCTION TREE:**
 
+![Screenshot 2023-09-05 220512](https://github.com/document-slasher-machine/summ01/assets/130657912/33ab50de-a1f7-44cd-93cc-d0d16eb73f4d)
