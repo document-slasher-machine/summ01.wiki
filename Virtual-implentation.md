@@ -3,3 +3,7 @@
 # 3d model
 ![WhatsApp Image 2023-09-01 at 21 44 36](https://github.com/document-slasher-machine/summ01/assets/130657912/4e9c4fe2-f845-4a62-a111-c172f7a43f7f)
 ![sum2](https://github.com/document-slasher-machine/summ01/assets/130657912/ea485917-1cd4-4b5d-83e9-50ce8c2a2545)
+![sum3](https://github.com/document-slasher-machine/summ01/assets/130657912/e57c5549-aa64-4c6b-8cec-20ea5f020f72)
+![sum4](https://github.com/document-slasher-machine/summ01/assets/130657912/ce4679c2-edb5-4a2c-8fd8-c255b7cd1513)
+![sum5](https://github.com/document-slasher-machine/summ01/assets/130657912/bbbfe037-636f-4979-a64a-3650c86dd7df)
+![sum6](https://github.com/document-slasher-machine/summ01/assets/130657912/1d0707e8-b8a1-4f3e-8df7-f5206972c656)
