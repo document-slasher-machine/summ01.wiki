@@ -7,3 +7,4 @@
 ![sum4](https://github.com/document-slasher-machine/summ01/assets/130657912/ce4679c2-edb5-4a2c-8fd8-c255b7cd1513)
 ![sum5](https://github.com/document-slasher-machine/summ01/assets/130657912/bbbfe037-636f-4979-a64a-3650c86dd7df)
 ![sum6](https://github.com/document-slasher-machine/summ01/assets/130657912/1d0707e8-b8a1-4f3e-8df7-f5206972c656)
+![sum10](https://github.com/document-slasher-machine/summ01/assets/130657912/446ced8d-2c03-464b-b85a-d6cec136711c)
