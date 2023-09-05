@@ -2,7 +2,7 @@
 
 SLN NO | Questions | Answers | objective/constraints/functions
 -- | -- | -- | --
-1 | What should be the total cost of the slasher? | The cost should be less than app. Rs.5000 | Constraint
+1 | What should be the total cost of the slasher? | The cost should be less than app. Rs.4000 | Constraint
 2 | Operating noise level | Less than 65 db(decibel). | Constraint
 3 | What should be the dimensions of the system? | The dimensions should be less than 2ft2ft2ft. | Constraint
 4 | Does it shows indication of power on and off a shredder? | yes | function
