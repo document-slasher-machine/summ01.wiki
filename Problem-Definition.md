@@ -7,12 +7,12 @@ SLN NO | Questions | Answers | objective/constraints/functions
 3 | Does it shows indication of power on and off a slasher? | yes | function
 4 | Do you need manual or automatic slasher? | Automatic slasher | Objective
 5 | What is the required document size? |A4 size | Constraint
-7 | what type of cuttings do you need? | strip cut | Objective
-9 | Should the document slasher be user friendly? | Yes | Objective
-10 | What should be the bin capacity ? | 0.5 kgs | Constraint
-11 | What should be the weight of the bot | 1.5 kgs. | Constraint
-13 | when do you want the product to be ready? | 1 month | Constraint
-14 | For what purpose do you need document slasher? | commercial / office purpose | Objective
+6 | what type of cuttings do you need? | strip cut | Objective
+7 | Should the document slasher be user friendly? | Yes | Objective
+8 | What should be the bin capacity ? | 0.5 kgs | Constraint
+9 | What should be the weight of the bot | 1.5 kgs. | Constraint
+10 | when do you want the product to be ready? | 1 month | Constraint
+11 | For what purpose do you need document slasher? | commercial / office purpose | Objective
 
 **Problem defintion..**
 
